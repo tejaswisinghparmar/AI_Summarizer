@@ -1,0 +1,7 @@
+#source /home/BLACK/Desktop/AI_Summary/.venv/bin/activate
+fastapi
+uvicorn[standard]
+python-docx
+PyMuPDF
+transformers
+torch
