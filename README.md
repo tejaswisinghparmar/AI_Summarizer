@@ -34,24 +34,7 @@ A full-stack application powered by cutting-edge AI models to help students and 
 - 10GB disk space for AI models
 - Virtual environment (already set up)
 
-### Installation (One Command!)
 
-```bash
-# Option 1: Using the startup script (Recommended)
-cd /home/BLACK/Desktop/AI_Summary
-./start.sh
-
-# Option 2: Manual startup
-# Terminal 1 - Backend
-cd /home/BLACK/Desktop/AI_Summary/backend
-source ../.venv/bin/activate
-uvicorn app.main:app --host 127.0.0.1 --port 8000
-
-# Terminal 2 - Frontend
-cd /home/BLACK/Desktop/AI_Summary
-source .venv/bin/activate
-python3 serve_frontend.py
-```
 
 ### Access the Application
 
